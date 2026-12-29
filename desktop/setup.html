@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'" />
+    <meta name="color-scheme" content="dark" />
+    <title>Meshed Potato FS 설정</title>
+    <link rel="stylesheet" href="setup.css" />
+  </head>
+  <body>
+    <form id="form">
+      <h1>이 PC 설정</h1>
+
+      <div class="set" id="tailscale">
+        <div>Tailscale<p id="account" role="status">확인하는 중…</p></div>
+        <button type="button" id="connect" hidden></button>
+      </div>
+      <div class="set">
+        <label for="name">이 PC 이름</label>
+        <input id="name" required maxlength="40" />
+      </div>
+      <div class="set">
+        <div>공유할 폴더<p>여기 있는 폴더만 내 다른 기기에서 보여요.</p></div>
+        <button type="button" id="add-folder">폴더 추가</button>
+      </div>
+      <ul id="folders"></ul>
+      <label class="set">
+        <span>로그인하면 자동 실행<small>끄려면 트레이 아이콘을 우클릭해 종료하세요.</small></span>
+        <input type="checkbox" id="login" />
+      </label>
+
+      <footer>
+        <p id="message" role="alert"></p>
+        <button type="button" id="link" hidden>Tailscale에서 HTTPS 켜기</button>
+        <button id="save" class="primary">저장하고 열기</button>
+      </footer>
+    </form>
+    <script src="setup.js"></script>
+  </body>
+</html>

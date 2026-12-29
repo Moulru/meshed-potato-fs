@@ -1,0 +1,10 @@
+{
+  "name": "Meshed Potato FS",
+  "short_name": "Meshed Potato",
+  "lang": "ko",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1c1c1d",
+  "theme_color": "#1c1c1d",
+  "icons": [{ "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}

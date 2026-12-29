@@ -1,0 +1,19 @@
+# Meshed Potato FS
+
+> A personal, serverless file manager for Windows, Mac, Linux and NAS. It shows the files of all your own computers in one window and connects them directly over Tailscale. Phones and tablets use it in the browser. 내 PC와 NAS의 파일을 한 화면에서 보고 옮기는 개인용 파일 관리자.
+
+- Name: Meshed Potato FS
+- Needs: a Tailscale account, with every device signed in to the same account
+- Installers: Windows x64 and Mac with Apple silicon. Linux, NAS and Intel Macs build from source.
+- Phones and tablets: any browser on a device in the same Tailscale account
+- Interface language: Korean
+- No cloud storage, no central server, no port forwarding
+- Only the owner's devices get in. It is not for sharing files with other people.
+- Files of a computer are available only while that computer is on
+- Features: browse, search, download, upload, rename, delete, copy and move between computers with resume, open videos in a player without downloading, one web address that opens whichever computer is on
+
+## Docs
+
+- [README in Korean](https://github.com/Moulru/meshed-potato-fs/blob/main/README.md): features, install, use
+- [README in English](https://github.com/Moulru/meshed-potato-fs/blob/main/README.en.md): features, install, use
+- [Latest release](https://github.com/Moulru/meshed-potato-fs/releases/latest): installers

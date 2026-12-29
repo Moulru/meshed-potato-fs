@@ -1,0 +1,66 @@
+{
+  "name": "files-manager",
+  "productName": "Meshed Potato FS",
+  "version": "0.5.0",
+  "private": true,
+  "description": "내 PC들의 파일을 한 창에서",
+  "author": "Moulru",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "node dev/run.mjs",
+    "dist": "electron-builder --publish never",
+    "test:ui": "node --test --test-timeout=60000 test/ui.test.js",
+    "test": "node --test --test-timeout=60000 --test-force-exit test/app.test.js"
+  },
+  "build": {
+    "appId": "cc.eous.files-manager",
+    "files": [
+      "*.js",
+      "*.html",
+      "*.css",
+      "*.png",
+      "*.woff2",
+      "pretendard-license.txt"
+    ],
+    "extraResources": [
+      {
+        "from": "../bin/${os}-${arch}",
+        "to": "bin"
+      }
+    ],
+    "artifactName": "MeshedPotatoFS-${os}-${arch}.${ext}",
+    "electronLanguages": [
+      "ko",
+      "en-US"
+    ],
+    "win": {
+      "executableName": "Files Manager",
+      "target": "nsis",
+      "icon": "icon.png",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": true,
+      "shortcutName": "Meshed Potato FS",
+      "perMachine": false,
+      "allowElevation": false
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "icon.png",
+      "category": "public.app-category.utilities",
+      "identity": "-",
+      "hardenedRuntime": false
+    },
+    "linux": {
+      "target": "dir",
+      "icon": "icon.png"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "playwright-core": "^1.66.1"
+  }
+}
