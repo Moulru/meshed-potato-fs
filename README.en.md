@@ -2,7 +2,7 @@
 
 [한국어](README.md) · **English**
 
-A personal file manager that shows the files of all your computers and your NAS in one window. It connects your own devices directly over [Tailscale](https://tailscale.com), without a server or cloud storage. The interface is in Korean.
+**Meshed Potato FS is a free file manager that shows the files of all your computers and your NAS in one window.** You can also open and download the files of your PC from your phone. It connects your own devices directly over [Tailscale](https://tailscale.com), without cloud storage or port forwarding. The interface is in Korean.
 
 **[Download](https://github.com/Moulru/meshed-potato-fs/releases/latest)** (Windows, Mac)
 

@@ -2,7 +2,7 @@
 
 **한국어** · [English](README.en.md)
 
-내 PC와 NAS의 파일을 한 화면에서 보고 옮기는 개인용 파일 관리자입니다. 서버나 클라우드 없이 [Tailscale](https://tailscale.com)로 내 기기끼리 직접 연결합니다.
+**Meshed Potato FS는 집과 회사의 PC, 노트북, NAS에 있는 파일을 한 화면에서 보고 옮기는 무료 파일 관리자입니다.** 휴대폰에서도 PC 파일을 열고 내려받을 수 있습니다. 클라우드에 올리거나 포트를 열 필요 없이 [Tailscale](https://tailscale.com)로 내 기기끼리 직접 연결합니다.
 
 **[내려받기](https://github.com/Moulru/meshed-potato-fs/releases/latest)** (Windows, Mac)
 
