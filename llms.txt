@@ -13,8 +13,20 @@
 - Files of a computer are available only while that computer is on
 - Features: browse, search, download, upload, rename, delete, copy and move between computers with resume, open videos in a player without downloading, one web address that opens whichever computer is on
 
+## Questions
+
+- Can I open the files of my home PC from my phone? Yes, in the browser, when both are signed in to the same Tailscale account and the PC is on.
+- 휴대폰에서 집 PC의 파일을 볼 수 있나요? 네. 휴대폰과 PC가 같은 Tailscale 계정으로 로그인되어 있고 PC가 켜져 있으면 브라우저에서 열고 내려받을 수 있습니다.
+- Do I need port forwarding or a fixed IP address? No.
+- 공유기에서 포트를 열어야 하나요? 아니요. 고정 IP도 필요 없습니다.
+- Are my files stored in a cloud? No, they stay on your own devices.
+- 파일이 클라우드에 저장되나요? 아니요. 파일은 내 기기에만 있습니다.
+- Is it free? Yes. A Tailscale account is also needed.
+- 무료인가요? 네. Tailscale 계정은 따로 필요합니다.
+
 ## Docs
 
+- [GitHub repository](https://github.com/Moulru/meshed-potato-fs): the home of the project
 - [README in Korean](https://github.com/Moulru/meshed-potato-fs/blob/main/README.md): features, install, use
 - [README in English](https://github.com/Moulru/meshed-potato-fs/blob/main/README.en.md): features, install, use
 - [Latest release](https://github.com/Moulru/meshed-potato-fs/releases/latest): installers
