@@ -17,14 +17,17 @@
 - Use it in the browser on iPhone, iPad and Android
 - One web address that opens whichever computer is on
 
-## Security
+## How it works and security
 
-It works only inside the private network that Tailscale creates.
+![Diagram: a typical cloud goes through a server, while Meshed Potato FS connects your own devices directly inside Tailscale](docs/structure.en.png)
 
-- **No access from outside.** No router ports are opened and there is no public address, so there is no entry point for outsiders to scan or attack.
-- **Only your devices get in.** Every request is checked to come from a device in your own Tailscale account. Other users you invite to the same private network can't get in either.
-- **Traffic is encrypted.** Tailscale (WireGuard) encrypts everything between devices. It stays encrypted when a direct connection isn't possible and it passes through a relay.
-- **Files stay on your devices.** Nothing is stored on an outside server, and only the folders you choose to share are visible.
+- **Closed to the internet**: It opens only inside your private Tailscale network. No address or port can be reached from the internet, so outsiders have no way in to probe for vulnerabilities.
+- **Only your devices**: Every request is checked to come from a device in the same Tailscale account. There is no extra password to create or leak.
+- **End-to-end encryption**: All traffic between devices is encrypted. Even when a direct connection isn't possible and a relay is used, [Tailscale can't read it](https://tailscale.com/blog/how-tailscale-works).
+- **No cloud storage**: Files stay on your devices, so a breach of someone else's server can't expose them.
+- **Only the folders you choose**: Files outside the shared folders can't be reached.
+
+Your Tailscale account is the key, so turn on two-factor authentication for the account you sign in with.
 
 ## Install
 
