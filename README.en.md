@@ -16,7 +16,15 @@
 - Open videos in your player without downloading them
 - Use it in the browser on iPhone, iPad and Android
 - One web address that opens whichever computer is on
-- Only your devices in the same Tailscale account get in, and only shared folders are shown
+
+## Security
+
+It works only inside the private network that Tailscale creates.
+
+- **No access from outside.** No router ports are opened and there is no public address, so there is no entry point for outsiders to scan or attack.
+- **Only your devices get in.** Every request is checked to come from a device in your own Tailscale account. Other users you invite to the same private network can't get in either.
+- **Traffic is encrypted.** Tailscale (WireGuard) encrypts everything between devices. It stays encrypted when a direct connection isn't possible and it passes through a relay.
+- **Files stay on your devices.** Nothing is stored on an outside server, and only the folders you choose to share are visible.
 
 ## Install
 

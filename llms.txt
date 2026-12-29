@@ -8,6 +8,7 @@
 - Phones and tablets: any browser on a device in the same Tailscale account
 - Interface language: Korean
 - No cloud storage, no central server, no port forwarding
+- Security: works only inside the owner's private Tailscale network. No public address, traffic encrypted by WireGuard, every request checked for the owner's account.
 - Only the owner's devices get in. It is not for sharing files with other people.
 - Files of a computer are available only while that computer is on
 - Features: browse, search, download, upload, rename, delete, copy and move between computers with resume, open videos in a player without downloading, one web address that opens whichever computer is on
